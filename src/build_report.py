@@ -50,7 +50,15 @@ def ru_numbers(table: str) -> str:
             c = re.sub(r"\$[^$]*\$", "x" * 5, c)
             return len(c.replace("**", ""))
 
-        w = [max(6, min(30, max(vis(r[j]) for r in rows if j < len(r)))) for j in range(ncol)]
+        def longest_word(c):
+            c = re.sub(r"\$[^$]*\$", "x" * 5, c).replace("**", "")
+            return max((len(t) for t in c.split()), default=1)
+
+        # ширина столбца не меньше самого длинного неразрывного слова в нём,
+        # иначе Word переносит заголовок по слогам («Сущнос|тей»)
+        w = [max(min(16, max(vis(r[j]) for r in rows if j < len(r))),
+                 max(longest_word(r[j]) for r in rows if j < len(r)) + 3)
+             for j in range(ncol)]
         lines[1] = "|" + "|".join("-" * x for x in w) + "|"
         if len(lines[0]) < 80:
             lines[0] = lines[0] + " " * (80 - len(lines[0]))

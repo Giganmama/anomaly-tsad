@@ -308,6 +308,7 @@ $$\mathcal{L}_{\mathrm{AE}_1} = \frac{1}{n} \lVert W - \mathrm{AE}_1(W) \rVert_2
 + \left(1 - \frac{1}{n}\right) \big\lVert W - \mathrm{AE}_2(\mathrm{AE}_1(W)) \big\rVert_2,$$
 
 $$\mathcal{L}_{\mathrm{AE}_2} = \frac{1}{n} \lVert W - \mathrm{AE}_2(W) \rVert_2
+
 - \left(1 - \frac{1}{n}\right) \big\lVert W - \mathrm{AE}_2(\mathrm{AE}_1(W)) \big\rVert_2.$$
 
 Знаки перед последним слагаемым противоположны, и в этом суть: второй
@@ -415,6 +416,7 @@ $$\mathrm{AssDis}(\mathcal{P}, \mathcal{S}; \mathcal{X}) = \left[ \frac{1}{L}
 Обучение ведётся минимаксной процедурой: суммарная функция потерь
 
 $$\mathcal{L} = \lVert \mathcal{X} - \hat{\mathcal{X}} \rVert_F^2
+
 - \lambda \big\lVert \mathrm{AssDis}(\mathcal{P}, \mathcal{S}; \mathcal{X}) \big\rVert_1$$
 
 оптимизируется в две фазы с остановкой градиента: в фазе минимизации
@@ -464,6 +466,7 @@ $$\mathcal{L}_1 = \epsilon^{-n} \lVert O_1 - W \rVert_2
 + (1 - \epsilon^{-n}) \lVert \hat{O}_2 - W \rVert_2,$$
 
 $$\mathcal{L}_2 = \epsilon^{-n} \lVert O_2 - W \rVert_2
+
 - (1 - \epsilon^{-n}) \lVert \hat{O}_2 - W \rVert_2,$$
 
 где $\epsilon$ — параметр, управляющий скоростью перехода. Как и в USAD,
