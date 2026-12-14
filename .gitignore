@@ -13,3 +13,8 @@ __pycache__/
 results/raw_*.csv
 results/log_*.txt
 *.log
+
+# артефакты сборки отчёта
+build/
+Отчет_НИР.docx
+Отчет_НИР.pdf
