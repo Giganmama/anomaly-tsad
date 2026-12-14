@@ -1,0 +1,10 @@
+{
+  "dataset": "smd",
+  "window": 10,
+  "seeds": 3,
+  "calibration": "stream",
+  "q": 0.95,
+  "n_cal": 100,
+  "n_entities": 28,
+  "n_features": 38
+}

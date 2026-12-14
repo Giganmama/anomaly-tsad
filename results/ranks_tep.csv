@@ -1,0 +1,12 @@
+model,mean_rank,not_distinguishable_from
+PCA,3.17,—
+1-NN,4.735,"LSTM-AE, LOF, OC-SVM, L2, LSTM-Pred, USAD, IForest"
+LSTM-AE,4.95,"1-NN, LOF, OC-SVM, L2, LSTM-Pred, USAD, IForest"
+LOF,5.005,"1-NN, LSTM-AE, OC-SVM, L2, LSTM-Pred, USAD, IForest"
+OC-SVM,5.005,"1-NN, LSTM-AE, LOF, L2, LSTM-Pred, USAD, IForest"
+L2,5.235,"1-NN, LSTM-AE, LOF, OC-SVM, LSTM-Pred, USAD, IForest"
+LSTM-Pred,5.88,"1-NN, LSTM-AE, LOF, OC-SVM, L2, USAD, IForest"
+USAD,5.88,"1-NN, LSTM-AE, LOF, OC-SVM, L2, LSTM-Pred, IForest"
+IForest,6.24,"1-NN, LSTM-AE, LOF, OC-SVM, L2, LSTM-Pred, USAD"
+Persistence,9.75,Random
+Random,10.15,Persistence

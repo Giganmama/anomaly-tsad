@@ -1,0 +1,8 @@
+model,mean_rank,not_distinguishable_from
+1-NN,2.536,"L2, PCA, OC-SVM, IForest"
+L2,2.857,"1-NN, PCA, OC-SVM, IForest, LOF"
+PCA,3.143,"1-NN, L2, OC-SVM, IForest, LOF"
+OC-SVM,3.964,"1-NN, L2, PCA, IForest, LOF"
+IForest,4.143,"1-NN, L2, PCA, OC-SVM, LOF"
+LOF,4.357,"L2, PCA, OC-SVM, IForest"
+Random,7.0,—

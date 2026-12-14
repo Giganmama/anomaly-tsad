@@ -1,0 +1,15 @@
+{
+  "dataset": "tep",
+  "window": 10,
+  "seeds": 3,
+  "groups": [
+    "trivial",
+    "classic",
+    "neural"
+  ],
+  "calibration": "stream",
+  "q": 0.95,
+  "n_cal": 100,
+  "n_entities": 100,
+  "n_features": 52
+}
