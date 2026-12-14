@@ -2,6 +2,11 @@
   "dataset": "skab",
   "window": 10,
   "seeds": 3,
+  "groups": [
+    "trivial",
+    "classic",
+    "neural"
+  ],
   "calibration": "stream",
   "q": 0.95,
   "n_cal": 100,
